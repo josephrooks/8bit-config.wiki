@@ -1,8 +1,4 @@
-![](https://i.imgur.com/nnIbAyO.png)
-
 Modmode creates a clear division between survival play and staff work, making it effortless for staff to jump back into what they were doing in survival after helping a community member or working on something community related together. It switches staff between the "Moderator" and "Modmode" states, each with its own set of commands and features.
-
-# How ModMode works
 
 When not in ModMode, moderators still get notifications for /modreqs (requests filed by players) and can use some features that don't affect the world directly like /kick, /ban, and /whois. Switch to ModMode for anything you need to do outside of normal survival gameplay.
 
@@ -20,6 +16,8 @@ You exit ModMode by running /modmode a second time, upon which it:
 - removes all ModMode-only permissions
 - returns your survival inventory and experience
 - teleports you back to where you entered ModMode
+
+![](https://i.imgur.com/nnIbAyO.png)
 
 # Granting permissions to Moderators
 
