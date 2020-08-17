@@ -6,6 +6,8 @@ The most used commands are summarized below. A more complete command reference i
 
 # Modreq Cheat Sheet
 
+![](https://i.imgur.com/gs8FgMT.png)
+
 ### ```/check```
 Show a list of open modreqs. Add ```-p <page number>``` to view other pages, i.e. ```/check -p 2```
 
