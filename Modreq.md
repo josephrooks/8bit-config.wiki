@@ -1,6 +1,6 @@
-Modreq is a feature anyone can use in-game to file a request for staff. Normal users can use ```/modreq <request details here>``` to open a new request. Online moderators are notified immediately, and offline moderators are notified of open modreqs when they log in.
+Modreq is a feature anyone can use in-game to file a request for staff. Normal users can use ```/modreq <request details here>``` to open a new request. Online moderators are notified immediately, and offline moderators are notified of open modreqs when they log in. The most used commands are summarized below. A more complete command reference is available on the [ModReq GitHub page](https://github.com/NerdNu/ModReq#commands).
 
-The most used commands are summarized below. A more complete command reference is available on the [ModReq GitHub page](https://github.com/NerdNu/ModReq#commands).
+![/check, /check #, and /claim # output](https://i.imgur.com/a5P4aIq.png)
 
 # Modreq Cheat Sheet
 
