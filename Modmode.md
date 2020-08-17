@@ -1,6 +1,6 @@
 Modmode switches staff between the "Moderator" and "Modmode" states, each with its own set of commands and features. This creates a clear division between survival play and moderation, while also making it extremely easy for moderators to jump back into what they were doing in survival after helping a community member.
 
-** To Do: **
+**To Do:**
 - Document commands available in both modes
 
 ## How ModMode works
