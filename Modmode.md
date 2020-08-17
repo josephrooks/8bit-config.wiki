@@ -3,7 +3,7 @@ Modmode switches staff between the "Moderator" and "Modmode" states, each with i
 **To Do:**
 - Document commands available in both modes
 
-## How ModMode works
+# How ModMode works
 
 When you run /modmode it does a bunch of things at once automatically:
 
@@ -20,7 +20,7 @@ You exit ModMode by running /modmode a second time, upon which it:
 - returns your survival inventory and experience
 - teleports you back to where you entered ModMode
 
-## Granting permissions to Moderators
+# Granting permissions to Moderators
 
 All staff should have "Moderator" set as their primary group to enable this:
 
@@ -28,7 +28,7 @@ All staff should have "Moderator" set as their primary group to enable this:
 
 The "moderator" group has "default" set as a parent group. Everything in "default" is automatically pulled in by that, so "default" doesn't need to be granted separately.
 
-## Additional permissions
+# Additional permissions
 
 Additional permissions for Admins, Owners, and TechAdmins are handled by [modmode-helper.sk](https://github.com/josephrooks/8bit-config/blob/master/plugins/Skript/scripts/modmode-helper.sk) which checks the user's permission level when entering /modmode and tacks on a few extra permissions for users who are allowed to have them.
 
