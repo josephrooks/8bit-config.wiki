@@ -31,7 +31,7 @@ Everything normal players can do is included in the "moderator" group, so the "d
 
 Additional permissions for Admins, Owners, and TechAdmins are handled by [modmode-helper.sk](https://github.com/josephrooks/8bit-config/blob/master/plugins/Skript/scripts/modmode-helper.sk) which checks the user's permission level when entering /modmode and tacks on a few extra permissions for users who are allowed to have them.
 
-Admins can use creative mode in ModMode and can add/remove people from the mod team. They're also able to /op themselves, but please avoid this whenever possible; I've tried to be thorough with my permissions to avoid needing it, so when it's needed it's usually a sign that I overlooked a permission node and it needs to be added to your group.
+Admins can use creative mode in ModMode and can add/remove people from the mod team. They're also able to /op themselves, but will be deopped when leaving ModMdoe. Please avoid using server op whenever possible due to the permission conflicts it can cause for you; I've tried to be thorough with my permissions to avoid needing it, so when it's needed it's usually a sign that I overlooked a permission I need to add.
 
 TechAdmins have a few extra permissions to reload specific configuration files when in ModMode, or run things that might 
 
