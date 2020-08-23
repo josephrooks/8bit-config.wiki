@@ -59,25 +59,22 @@ Blocked containers can be opened when in ModMode.
 
 ## MobLimiter and EntityControl
 
-MobLimiter culls mobs. EntityControl is just for counting mobs and identifying groups of them.
+MobLimiter keeps the entity count low and provides information on entities around you when you teleport to an area. EntityControl is just for counting mobs and identifying groups of them.
 
-`/ec count`
-Count all mobs. 
+#### `/ec count [<world>]`
+Count entities in the specified world, or the player's current world if not specified.
 
-`/ec list`
+#### `/ec list [<world>][page #]
+List entity groups in the specified world (world, world_nether, or world_the_end) or the player's current world. Add a page number to see further results, for example `/ec list 2` or `/ec list world_the_end 2`.
 
-`/ec tp #`
+#### `/ec tp [<world>] #`
+Teleport to a group of entities shown in `/ec list`, optionally in its specified world (world, world_nether, or world_the_end).
 
-`/moblimiter`
-Lists all subcommands. Available to all users.
+#### `/moblimiter count`
+Count all living entities around just your current location. Requires `moblimiter.count`.
 
-* `/moblimiter help` — Prints a description of what MobLimiter does. Available to all users.
-
-* `/moblimiter reload` — Reload the plugin configuration. Requires `moblimiter.reload`.
-
-* `/moblimiter count` — Count all living entities in your chunk and view radius. Requires `moblimiter.count`.
-
-* `/moblimiter limits` — Print all configured limits. Requires `moblimiter.limits`.
+#### `/moblimiter limits`
+Shows you all configured mob limits. Requires `moblimiter.limits`.
 
 * `/moblimiter check` — Inspect the mob you're looking at, printing its age, limits and statuses. Requires `moblimiter.check`.
 
