@@ -25,8 +25,6 @@ You exit ModMode by running /modmode a second time, upon which it:
 - returns your survival inventory and experience
 - teleports you back to where you entered ModMode
 
-![](https://i.imgur.com/nnIbAyO.png)
-
 <br>
 
 # Granting permissions to Moderators
