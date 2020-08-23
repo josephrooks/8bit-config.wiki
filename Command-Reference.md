@@ -1,8 +1,10 @@
-# Moderator Commands
-
 Notes:
 * If you need to roll back entities with custom NBT data (armor stands wearing armor or item frames containing enchanted items, etc.) please talk to a TechAdmin as CoreProtect does not handle these properly.
 * `For [world]` the options are `world`, `world_nether`, `world_the_end`, and `world_resource_nether`.
+
+To Do:
+* Add admin-only commands
+* Add night vision toggle when in ModMode
 
 ## ModMode
 
@@ -116,8 +118,3 @@ Show info about a player.
 
 #### `/seen <player>`
 Show when a player was last online.
-
-<br>
-
-# Admin Commands
-
