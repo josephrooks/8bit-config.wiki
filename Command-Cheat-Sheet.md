@@ -51,22 +51,25 @@ Open a player's inventory.
 #### ```/openender <player>```
 Open a player's ender chest.
 
-```/silentchest [on|off|check]``` — Chests are opened silently when in ModMode.
+#### ```/silentchest [on|off|check]```
+Chests are opened silently when in ModMode.
 
-```/anychest [on|off|check]``` — Blocked containers can be opened when in ModMode.
+#### ```/anychest [on|off|check]```
+Blocked containers can be opened when in ModMode.
 
 ## MobLimiter and EntityControl
 
 MobLimiter culls mobs. EntityControl is just for counting mobs and identifying groups of them.
 
-```/ec count```
+`/ec count`
 Count all mobs. 
 
-```/ec list```
+`/ec list`
 
-```/ec tp #```
+`/ec tp #`
 
-* `/moblimiter` — Lists all subcommands. Available to all users.
+`/moblimiter`
+Lists all subcommands. Available to all users.
 
 * `/moblimiter help` — Prints a description of what MobLimiter does. Available to all users.
 
