@@ -10,7 +10,7 @@ To Do:
 
 ## Modreq
 
-Full explanation available [here](https://github.com/josephrooks/8bit-config/wiki/Modreq).
+More detailed explanation available [here](https://github.com/josephrooks/8bit-config/wiki/Modreq).
 
 #### ```/check```
 Show a list of open modreqs. Add ```-p <page number>``` to view other pages, i.e. ```/check -p 2```
