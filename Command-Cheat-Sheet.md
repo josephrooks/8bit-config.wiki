@@ -8,9 +8,17 @@ To Do:
 * Full brightness toggle in ModMode
 * /co rollback commands
 
+## ModMode
+
+ModMode only has one command: `/modmode`. When not in ModMode, moderators still get notifications for /modreqs (requests filed by players) and can use some features that don't affect the world directly. For most of the commands below though, you'll need to switch to ModMode.
+
+More detailed information about how it works [here](https://github.com/josephrooks/8bit-config/wiki/Modmode).
+
 ## Modreq
 
-More detailed explanation available [here](https://github.com/josephrooks/8bit-config/wiki/Modreq).
+![Modreq command output](https://i.imgur.com/dbvn9iz.png)
+
+Modreq is an in-game help ticket system. Normal users can use ```/modreq <details here>``` to file a new request. Online moderators are notified immediately, while offline moderators are notified of open modreqs when they log in. Requests include the location where they were filed, so moderators in [ModMode](https://github.com/josephrooks/8bit-config/wiki/Modmode) can easily teleport to them.
 
 #### ```/check```
 Show a list of open modreqs. Add ```-p <page number>``` to view other pages, i.e. ```/check -p 2```
