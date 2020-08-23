@@ -109,15 +109,17 @@ Shows a list of who is in which dimension.
 #### `/mvtp <world>`
 Teleport to a dimension.
 
+#### `/nearby`
+Shows who is around you. Useful in conjunction with EntityControl teleports to find out which user is loading an area.
+
+#### `/getpos <player>`
+Get just the current location of a player.
+
 #### `/whois <player>`
 Show info about a player.
 
 #### `/seen <player>`
 Show when a player was last online.
-
-#### `/getpos <player>`
-Get just the current location of a player.
-
 
 <br>
 
