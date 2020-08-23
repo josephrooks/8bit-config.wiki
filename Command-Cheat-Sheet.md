@@ -2,7 +2,7 @@
 
 Notes:
 * If you need to roll back entities with custom NBT data (armor stands wearing armor or item frames containing enchanted items, etc.) please talk to a TechAdmin as CoreProtect does not handle these properly.
-* Options for `[world]` in any of the commands below are `world`, `world_nether`, `world_the_end`, and `world_resource_nether`.
+* `For [world]` the options are `world`, `world_nether`, `world_the_end`, and `world_resource_nether`.
 
 To Do:
 * Full brightness toggle in ModMode
