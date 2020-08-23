@@ -1,3 +1,5 @@
+<br>
+
 ## Modreq
 
 Full explanation available [here](https://github.com/josephrooks/8bit-config/wiki/Modreq).
@@ -53,7 +55,3 @@ Chests are opened silently when in ModMode.
 
 #### ```/anychest [on|off|check]```
 Blocked containers can be opened when in ModMode.
-
-<br><br><br>
-
-## Admin-Only Commands
