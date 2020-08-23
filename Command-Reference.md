@@ -8,9 +8,7 @@ To Do:
 
 ## ModMode
 
-ModMode only has one command: `/modmode`. When not in ModMode, moderators still get notifications for /modreqs (requests filed by players) and can use some features that don't affect the world directly. For most of the commands below though, you'll need to switch to ModMode.
-
-More detailed information about how it works [here](https://github.com/josephrooks/8bit-config/wiki/Modmode).
+ModMode only has one command: `/modmode`. When not in ModMode, moderators still get notifications for /modreqs (requests filed by players) and can use some features that don't affect the world directly. For most of the commands below though, you'll need to switch to ModMode. More detailed information about how it works [here](https://github.com/josephrooks/8bit-config/wiki/Modmode).
 
 ## Modreq
 
