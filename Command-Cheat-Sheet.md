@@ -36,9 +36,11 @@ Moderators are vanished automatically when entering ModMode. While vanished they
 #### ```/unvanish```
 Disable vanish, appear normally to players.
 
+<br>
+
 ## OpenInv
 
-Unlike the Essentials functionality it replaced, OpenInv also works for offline players.
+A replacement for /invsee that works for offline players.
 
 #### ```/openinv <player>```
 Open a player's inventory.
