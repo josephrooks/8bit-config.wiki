@@ -99,7 +99,7 @@ In-game staff chat.
 Shows a list of who is in which dimension.
 
 #### `/mvtp <world>`
-Teleport to a dimension. Options are `world`, `world_nether`, `world_the_end`, and `world_resource_nether`.
+Teleport to a dimension.
 
 #### `/whois <player>`
 Show info about a player.
