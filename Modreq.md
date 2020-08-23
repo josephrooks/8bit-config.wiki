@@ -4,6 +4,6 @@ Modreq is an in-game help ticket system. Normal users can use ```/modreq <detail
 
 The most used commands are summarized below. A more complete command reference is available on the [original GitHub repository](https://github.com/NerdNu/ModReq#commands).
 
-# Modreq Cheat Sheet
+### Modreq Cheat Sheet
 
 Moved to [[Command Reference]].
