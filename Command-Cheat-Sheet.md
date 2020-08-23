@@ -1,5 +1,3 @@
-# Moderator Commands
-
 ## Modreq
 
 Full explanation available [here](https://github.com/josephrooks/8bit-config/wiki/Modreq).
@@ -27,6 +25,8 @@ Reopen a closed modreq.
 
 #### ```/elevate #```
 Elevate a modreq to an Admin. Most useful when sharing the location of something with them so they can get to it easily. Can also be used to share the location and/or details of a technical issue with a TechAdmin.
+
+<br>
 
 ## Vanish
 
