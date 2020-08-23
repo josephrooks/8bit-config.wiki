@@ -1,4 +1,5 @@
 <br>
+# Moderator Commands
 
 ## Modreq
 
@@ -50,8 +51,34 @@ Open a player's inventory.
 #### ```/openender <player>```
 Open a player's ender chest.
 
-#### ```/silentchest [on|off|check]```
-Chests are opened silently when in ModMode.
+```/silentchest [on|off|check]``` — Chests are opened silently when in ModMode.
 
-#### ```/anychest [on|off|check]```
-Blocked containers can be opened when in ModMode.
+```/anychest [on|off|check]``` — Blocked containers can be opened when in ModMode.
+
+## MobLimiter and EntityControl
+
+MobLimiter culls mobs. EntityControl is just for counting mobs and identifying groups of them.
+
+```/ec count```
+Count all mobs. 
+
+```/ec list```
+
+```/ec tp #```
+
+* `/moblimiter` — Lists all subcommands. Available to all users.
+
+* `/moblimiter help` — Prints a description of what MobLimiter does. Available to all users.
+
+* `/moblimiter reload` — Reload the plugin configuration. Requires `moblimiter.reload`.
+
+* `/moblimiter count` — Count all living entities in your chunk and view radius. Requires `moblimiter.count`.
+
+* `/moblimiter limits` — Print all configured limits. Requires `moblimiter.limits`.
+
+* `/moblimiter check` — Inspect the mob you're looking at, printing its age, limits and statuses. Requires `moblimiter.check`.
+
+<br>
+
+# Admin Commands
+
