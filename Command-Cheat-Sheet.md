@@ -90,8 +90,7 @@ Inspect the mob you're looking at, printing its age, limits and statuses.
 Shows a list of who is in which dimension.
 
 #### `/mvtp <world>`
-Teleport to the spawn of a specific dimension.
-Options are `world`, `world_nether`, `world_the_end`, and `world_resource_nether`.
+Teleport to a dimension. Options are `world`, `world_nether`, `world_the_end`, and `world_resource_nether`.
 
 <br>
 
