@@ -1,5 +1,6 @@
-<br>
 # Moderator Commands
+
+
 
 ## Modreq
 
@@ -80,6 +81,13 @@ Shows you all configured mob limits. Requires `moblimiter.limits`.
 
 #### `/moblimiter check`
 Inspect the mob you're looking at, printing its age, limits and statuses.
+
+<br>
+
+## Multiverse
+
+`/mvwho` - Shows a list of who is in which dimension.
+`/mvtp <world>` - Teleport to a specific dimension. Options are `world`, `world_nether`, `world_the_end`, and `world_resource_nether`.
 
 <br>
 
