@@ -30,26 +30,26 @@ Elevate a modreq to an Admin. Most useful when sharing the location of something
 
 ## Vanish
 
-```/vanish```
+####```/vanish```
 Moderators are vanished automatically when entering ModMode. While vanished they are fully invisible (including armor and the tab list, even to hacked clients) and can't pick up or drop items.
 
-```/unvanish```
+####```/unvanish```
 Disable vanish, appear normally to players.
 
 ## OpenInv
 
 Unlike the Essentials functionality it replaced, OpenInv also works for offline players.
 
-```/openinv <player>```
+####```/openinv <player>```
 Open a player's inventory.
 
-```/openender <player>```
+####```/openender <player>```
 Open a player's ender chest.
 
-```/silentchest [on|off|check]```
+####```/silentchest [on|off|check]```
 Chests are opened silently when in ModMode.
 
-```/anychest [on|off|check]```
+####```/anychest [on|off|check]```
 Blocked containers can be opened when in ModMode.
 
 ## Admin-Only Commands
