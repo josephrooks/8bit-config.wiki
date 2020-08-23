@@ -57,6 +57,8 @@ Chests are opened silently when in ModMode.
 #### ```/anychest [on|off|check]```
 Blocked containers can be opened when in ModMode.
 
+<br>
+
 ## MobLimiter and EntityControl
 
 MobLimiter keeps the entity count low and provides information on entities around you when you teleport to an area. EntityControl is just for counting mobs and identifying groups of them.
@@ -76,7 +78,8 @@ Count all living entities around just your current location. Requires `moblimite
 #### `/moblimiter limits`
 Shows you all configured mob limits. Requires `moblimiter.limits`.
 
-* `/moblimiter check` — Inspect the mob you're looking at, printing its age, limits and statuses. Requires `moblimiter.check`.
+#### `/moblimiter check`
+Inspect the mob you're looking at, printing its age, limits and statuses.
 
 <br>
 
