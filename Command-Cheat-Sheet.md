@@ -1,6 +1,12 @@
 # Moderator Commands
 
+Notes:
+* If you need to roll back entities with custom NBT data (armor stands wearing armor or item frames containing enchanted items, etc.) please talk to a TechAdmin as CoreProtect does not handle these properly.
+* Options for `[world]` in any of the commands below are `world`, `world_nether`, `world_the_end`, and `world_resource_nether`.
 
+To Do:
+* Full brightness toggle in ModMode
+* /co rollback commands
 
 ## Modreq
 
@@ -12,32 +18,32 @@ Show a list of open modreqs. Add ```-p <page number>``` to view other pages, i.e
 #### ```/check #```
 Show the details of a specific modreq.
 
-#### ```/tp-id #```
+#### `/tp-id #`
 Teleport to the location where a modreq was filed. (Requires entering ModMode.)
 
-#### ```/claim #```
+#### `/claim #`
 Assign a modreq to yourself.
 
-#### ```/unclaim #```
+#### `/unclaim #`
 Unclaim a modreq so someone else can claim it.
 
-#### ```/done # [optional note]```
+#### `/done # [optional note]`
 Close a request after you've taken care of it.
 
-#### ```/reopen #```
+#### `/reopen #`
 Reopen a closed modreq.
 
-#### ```/elevate #```
+#### `/elevate #`
 Elevate a modreq to an Admin. Most useful when sharing the location of something with them so they can get to it easily. Can also be used to share the location and/or details of a technical issue with a TechAdmin.
 
 <br>
 
 ## Vanish
 
-#### ```/vanish```
+#### `/vanish`
 Moderators are vanished automatically when entering ModMode. While vanished they are fully invisible (including armor and the tab list, even to hacked clients) and can't pick up or drop items.
 
-#### ```/unvanish```
+#### `/unvanish`
 Disable vanish, appear normally to players.
 
 <br>
@@ -46,16 +52,16 @@ Disable vanish, appear normally to players.
 
 A replacement for /invsee that works for offline players.
 
-#### ```/openinv <player>```
+#### `/openinv <player>`
 Open a player's inventory.
 
-#### ```/openender <player>```
+#### `/openender <player>`
 Open a player's ender chest.
 
-#### ```/silentchest [on|off|check]```
+#### `/silentchest [on|off|check]`
 Chests are opened silently when in ModMode.
 
-#### ```/anychest [on|off|check]```
+#### `/anychest [on|off|check]`
 Blocked containers can be opened when in ModMode.
 
 <br>
@@ -71,7 +77,7 @@ Count entities in the specified world, or the player's current world if not spec
 List entity groups in the specified world (world, world_nether, or world_the_end) or the player's current world. Add a page number to see further results, for example `/ec list 2` or `/ec list world_the_end 2`.
 
 #### `/ec tp [<world>] #`
-Teleport to a group of entities shown in `/ec list`, optionally in its specified world (world, world_nether, or world_the_end).
+Teleport to a group of entities shown in `/ec list`, optionally in its specified world.
 
 #### `/moblimiter count`
 Count all living entities around just your current location. Requires `moblimiter.count`.
@@ -84,13 +90,26 @@ Inspect the mob you're looking at, printing its age, limits and statuses.
 
 <br>
 
-## Multiverse List & Teleport
+## Other Odds & Ends
+
+#### `/helpop <message>`
+In-game staff chat.
 
 #### `/mvwho`
 Shows a list of who is in which dimension.
 
 #### `/mvtp <world>`
 Teleport to a dimension. Options are `world`, `world_nether`, `world_the_end`, and `world_resource_nether`.
+
+#### `/whois <player>`
+Show info about a player.
+
+#### `/seen <player>`
+Show when a player was last online.
+
+#### `/getpos <player>`
+Get just the current location of a player.
+
 
 <br>
 
