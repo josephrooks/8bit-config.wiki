@@ -1,6 +1,6 @@
-For a list of commands moderators can use in ModMode, see [[Command Cheat Sheet]] instead.
+_(For a list of commands moderators can use in ModMode, see [[Command Cheat Sheet]] instead.)_
 
-<br>
+---
 
 Modmode creates a clear division between survival play and staff work, making it effortless for staff to jump back into what they were doing in survival after helping a community member or working on something community related together. It switches staff between the "Moderator" and "Modmode" states, each with its own set of commands and features.
 
