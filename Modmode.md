@@ -6,6 +6,8 @@ Modmode creates a clear division between survival play and staff work, making it
 
 When not in ModMode, moderators still get notifications for /modreqs (requests filed by players) and can use some features that don't affect the world directly like /kick, /ban, and /whois. Switch to ModMode for anything you need to do outside of normal survival gameplay.
 
+<br>
+
 When you run /modmode it does a bunch of things at once automatically:
 
 - saves your inventory, experience, and current location
@@ -13,6 +15,8 @@ When you run /modmode it does a bunch of things at once automatically:
 - gives you a set of ModMode-only permissions
 - vanishes you and disables collisions and item pickups (disable with /unvanish)
 - enables you to teleport to a user's modreq using /tp-id <id number>
+
+<br>
 
 You exit ModMode by running /modmode a second time, upon which it:
 
@@ -23,6 +27,8 @@ You exit ModMode by running /modmode a second time, upon which it:
 
 ![](https://i.imgur.com/nnIbAyO.png)
 
+<br>
+
 # Granting permissions to Moderators
 
 All staff should have "moderator" set as their primary group. To do this, an Admin enters ModMode (by running /modmode) and then runs:
@@ -30,6 +36,8 @@ All staff should have "moderator" set as their primary group. To do this, an Adm
 ```/lp user <username> parent switchprimarygroup moderator```
 
 Everything normal players can do is included in the "moderator" group, so the "default" doesn't need to be given to them separately.
+
+<br>
 
 # Additional permissions
 
