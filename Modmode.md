@@ -1,4 +1,4 @@
-_(For a list of commands moderators can use in ModMode, see [[Command Cheat Sheet]] instead.)_
+_(For a list of commands moderators can use in ModMode, see [[Command Reference]] instead.)_
 
 ---
 
