@@ -52,6 +52,6 @@ Chests are opened silently when in ModMode.
 #### ```/anychest [on|off|check]```
 Blocked containers can be opened when in ModMode.
 
-<p></p>
+<br><br><br>
 
 ## Admin-Only Commands
