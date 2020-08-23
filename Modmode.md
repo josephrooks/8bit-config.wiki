@@ -1,5 +1,7 @@
 For a list of commands moderators can use in ModMode, see [[Command Cheat Sheet]] instead.
 
+<br>
+
 Modmode creates a clear division between survival play and staff work, making it effortless for staff to jump back into what they were doing in survival after helping a community member or working on something community related together. It switches staff between the "Moderator" and "Modmode" states, each with its own set of commands and features.
 
 When not in ModMode, moderators still get notifications for /modreqs (requests filed by players) and can use some features that don't affect the world directly like /kick, /ban, and /whois. Switch to ModMode for anything you need to do outside of normal survival gameplay.
