@@ -1,4 +1,6 @@
-# Modreq Cheat Sheet
+
+
+## Modreq Commands
 
 ![](https://i.imgur.com/gs8FgMT.png)
 
@@ -11,17 +13,17 @@ Show the details of a specific modreq.
 #### ```/tp-id #```
 Teleport to the location where a modreq was filed. (Requires entering ModMode.)
 
-### ```/claim #```
+#### ```/claim #```
 Assign a modreq to yourself.
 
-### ```/unclaim #```
+#### ```/unclaim #```
 Unclaim a modreq so someone else can claim it.
 
-### ```/done # [optional note]```
+#### ```/done # [optional note]```
 Close a request after you've taken care of it.
 
-### ```/reopen #```
+#### ```/reopen #```
 Reopen a closed modreq.
 
-### ```/elevate #```
+#### ```/elevate #```
 Elevate a modreq to an Admin. Most useful when sharing the location of something with them so they can get to it easily. Can also be used to share the location and/or details of a technical issue with a TechAdmin.
