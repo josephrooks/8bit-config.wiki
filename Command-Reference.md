@@ -4,10 +4,6 @@ Notes:
 * If you need to roll back entities with custom NBT data (armor stands wearing armor or item frames containing enchanted items, etc.) please talk to a TechAdmin as CoreProtect does not handle these properly.
 * `For [world]` the options are `world`, `world_nether`, `world_the_end`, and `world_resource_nether`.
 
-To Do:
-* Full brightness toggle in ModMode
-* /co rollback commands
-
 ## ModMode
 
 ModMode only has one command: `/modmode`. When not in ModMode, moderators still get notifications for /modreqs (requests filed by players) and can use some features that don't affect the world directly. For most of the commands below though, you'll need to switch to ModMode.
