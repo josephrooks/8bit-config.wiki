@@ -67,7 +67,7 @@ MobLimiter keeps the entity count low and provides information on entities aroun
 #### `/ec count [<world>]`
 Count entities in the specified world, or the player's current world if not specified.
 
-#### `/ec list [<world>][page #]
+#### `/ec list [<world>][page #]`
 List entity groups in the specified world (world, world_nether, or world_the_end) or the player's current world. Add a page number to see further results, for example `/ec list 2` or `/ec list world_the_end 2`.
 
 #### `/ec tp [<world>] #`
