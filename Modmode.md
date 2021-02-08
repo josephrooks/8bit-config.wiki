@@ -39,7 +39,7 @@ To clear someone's moderator permissions, use:
 
 ```/lp user <username> parent clear```
 
-If their moderator color doesn't disappear after using this command, it was probably given manually using `/nickname` at some point. Try:
+If their moderator color doesn't disappear after using this command, it was probably added via `/nickname` at some point. Try:
 
 ```/nickname username```
 
