@@ -27,13 +27,17 @@ You exit ModMode by running /modmode a second time, upon which it:
 
 <br>
 
-# Granting permissions to Moderators
+# Adding and Removing Moderators
 
 All staff should have "moderator" set as their primary group. To do this, an Admin enters ModMode (by running /modmode) and then runs:
 
 ```/lp user <username> parent switchprimarygroup moderator```
 
-Everything normal players can do is included in the "moderator" group, so the "default" doesn't need to be given to them separately.
+This gives them their Moderator permissions plus changes their username color automatically.
+
+To clear someone's moderator permissions, use:
+
+```/lp user <username> parent clear```
 
 <br>
 
