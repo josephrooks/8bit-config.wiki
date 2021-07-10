@@ -44,7 +44,7 @@ Page through them and find `lava-flow` on page 4, and set it to `Deny`.
 
 ### Set Alias for new world:
 
-`/mvm set alias Resource Nether (July)`
+`/mvm set alias "Resource Nether (July)"`
 `/mvm set color gold`
 
 
