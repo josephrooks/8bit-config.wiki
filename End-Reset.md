@@ -4,7 +4,7 @@ Note that these instructions are for the Worldborder plugin, not vanilla Minecra
 
 ### Procedure
 
-<br>1. Set the worldborder corners to the corners of the preserved area (the 4k square centered on 0,0):**
+<br>**Set the worldborder corners to the corners of the preserved area (the 4k square centered on 0,0):**
 
 `/wb world_the_end setcorners 2000 2000 -2000 -2000`
 
