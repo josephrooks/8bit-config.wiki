@@ -51,13 +51,6 @@ Page through them and find `lava-flow` on page 4, and set it to `Deny`.
 
 ### Remove the current Resource Nether:
 
-`/mvremove {current resource nether name}`
+`/mvremove {current resource nether name}
 
 The old Resource Nether will be available via FTP until deleted manually.
-
-
-### WorldGuard High Frequency Flags
-
-Go to `/plugins/WorldGuard/worlds/world_nether_resource_yyyy_mm/config.yml` and add:
-
-![](https://i.imgur.com/C69YFt2.png)
