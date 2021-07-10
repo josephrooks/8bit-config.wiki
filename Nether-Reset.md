@@ -4,9 +4,9 @@
 
 ### Create a new Resource Nether:
 
-(Replace `yyyy` with the year and `mm` with the month.)
+Replace `yyyy` with the year and `mm` with the month.
 
-`/mvcreate world_nether_resource_yyyy_mm
+`/mvcreate world_nether_resource_yyyy_mm`
 
 
 
