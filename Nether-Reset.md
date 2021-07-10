@@ -1,8 +1,6 @@
 ## Procedure
 
-**Do not do any of these steps** until you have read these instructions in their entirety and asked any questions you have.
-
-
+Read these instructions _before doing any of the steps_.
 
 ### Create a new Resource Nether:
 
@@ -19,10 +17,9 @@ Teleport to the world you defined in the last step:
 
 `/mvtp world_nether_resource_yyyy_mm`
 
-While inside the Resource Nether, set these gamerules:
+Then, while there, set these gamerules:
 
 `/mvgamerule doMobSpawning false`
-
 `/mvgamerule keepInventory true`
 
 You can list gamerules for Multiverse worlds using `/mvgamerules`
@@ -57,3 +54,11 @@ Page through them and find `lava-flow` on page 4, and set it to `Deny`.
 `/mvremove {current resource nether name}
 
 The old Resource Nether will be available via FTP until deleted manually.
+
+
+### WorldGuard High Frequency Flags
+
+Go to `/plugins/WorldGuard/worlds/world_nether_resource_yyyy_mm/config.yml` and add:
+
+```regions:
+    high-frequency-flags: true```
