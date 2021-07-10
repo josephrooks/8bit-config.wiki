@@ -8,7 +8,9 @@ Note that these instructions are for the Worldborder plugin, not vanilla Minecra
 
 `/wb world_the_end setcorners 2000 2000 -2000 -2000`
 
-<p>
+
+***
+
 
 **Run and then confirm the trim command:**
 
