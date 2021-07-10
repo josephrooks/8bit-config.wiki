@@ -8,7 +8,7 @@ Note that these instructions are for the Worldborder plugin, not vanilla Minecra
 
 `/wb world_the_end setcorners 2000 2000 -2000 -2000`
 
-
+<p>
 
 **Run and then confirm the trim command:**
 
@@ -16,11 +16,13 @@ Note that these instructions are for the Worldborder plugin, not vanilla Minecra
 
 `/wb trim confirm`
 
+<p>
 
 **Set the corners back to their original value to make a 40k squared area:**
 
 `/wb world_the_end setcorners 20000 20000 -20000 -20000`
 
+<p>
 
 **Pre-generate the terrain to the worldborder:**
 
