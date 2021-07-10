@@ -19,9 +19,10 @@ Teleport to the world you defined in the last step:
 
 `/mvtp world_nether_resource_yyyy_mm`
 
-Then, while there, set these gamerules:
+While inside the Resource Nether, set these gamerules:
 
 `/mvgamerule doMobSpawning false`
+
 `/mvgamerule keepInventory true`
 
 You can list gamerules for Multiverse worlds using `/mvgamerules`
