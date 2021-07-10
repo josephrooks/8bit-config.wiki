@@ -4,26 +4,20 @@ Note that these instructions are for the Worldborder plugin, not vanilla Minecra
 
 ## Procedure
 
-**Set the worldborder corners to the corners of the preserved area (the 4k square centered on 0,0):**
+1. Set the worldborder corners to the corners of the preserved area (the 4k square centered on 0,0):**
 
 `/wb world_the_end setcorners 2000 2000 -2000 -2000`
 
-***
-
-**Run and then confirm the trim command:**
+<br>2. Run and then confirm the trim command:
 
 `/wb world_the_end trim 5000 0`
 
 `/wb trim confirm`
 
-***
-
-**Set the corners back to their original value to make a 40k squared area:**
+<br>3. Set the corners back to their original value to make a 40k squared area:
 
 `/wb world_the_end setcorners 20000 20000 -20000 -20000`
 
-***
-
-**Pre-generate the terrain to the worldborder:**
+<br>4. Pre-generate the terrain to the worldborder:
 
 `/wb world_the_end fill 10 200`
