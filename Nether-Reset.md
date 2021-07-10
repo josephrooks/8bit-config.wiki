@@ -60,5 +60,5 @@ The old Resource Nether will be available via FTP until deleted manually.
 
 Go to `/plugins/WorldGuard/worlds/world_nether_resource_yyyy_mm/config.yml` and add:
 
-```regions:
-    high-frequency-flags: true```
+`regions:
+    high-frequency-flags: true`
