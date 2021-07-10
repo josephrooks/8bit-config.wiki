@@ -2,7 +2,7 @@ End resets can be done while the server is running. However, it's a good idea to
 
 ### Procedure
 
-Before starting, check who is currently in the End using `/mvwho` and then warn everyone not to enter the End for about 15 minutes.
+Before starting, check who is currently in the End using `/mvwho` and give a warning not to enter the End for 15 minutes.
 
 **Set the worldborder corners to the corners of the preserved area (the 4k square centered on 0,0):**
 
