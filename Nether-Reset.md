@@ -1,6 +1,6 @@
 ## Procedure
 
-Read these instructions _before doing any of the steps_.
+ **Do not do any of these steps** until you have read these instructions in their entirety and asked any questions you have.
 
 ### Create a new Resource Nether:
 
