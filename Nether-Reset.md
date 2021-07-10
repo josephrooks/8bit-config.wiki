@@ -26,14 +26,6 @@ You can list gamerules for Multiverse worlds using `/mvgamerules`
 
 
 
-### Region Flags
-
-Teleport to the Resource Nether and run `/rg flags` to get a list of flags.
-
-Page through them and find `lava-flow` on page 4, and set it to `Deny`.
-
-
-
 ### Link the existing Multiverse Portal to the new Resource Nether:
 
 `/mvp select ResourceNether`
