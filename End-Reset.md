@@ -2,7 +2,7 @@ End resets can be done while the server is running. However, it's a good idea to
 
 Note that these instructions are for the Worldborder plugin, not vanilla Minecraft's built-in world border feature.
 
-## Procedure
+### Procedure
 
 <br>1. Set the worldborder corners to the corners of the preserved area (the 4k square centered on 0,0):**
 
