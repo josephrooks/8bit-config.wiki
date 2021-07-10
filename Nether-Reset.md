@@ -49,8 +49,8 @@ Page through them and find `lava-flow` on page 4, and set it to `Deny`.
 
 
 
-### Remove the current Resource Nether:
+### Remove the old Resource Nether:
 
-`/mvremove {current resource nether name}
+`/mvremove {current resource nether name}`
 
-The old Resource Nether will be available via FTP until deleted manually.
+The old Resource Nether will be available in the file system until deleted manually via FTP or the command line.
